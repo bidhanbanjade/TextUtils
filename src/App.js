@@ -1,11 +1,11 @@
 
 import { useState } from 'react';
 import './App.css';
-import About from './components/About';
+// import About from './components/About';
 import Navbar from './components/Navbar';
 import TextForm from './components/TextForm';
 import Alert from './components/Alert';
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+// import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 
 function App() {
@@ -45,17 +45,19 @@ function App() {
 
   return (
     <>
-    <BrowserRouter>
+    <Navbar title ='TextUtils2' mode= {Mode} abouttext = 'About TextUtils' toggleMode={toggleMode}/>
+    <Alert alert={alert}/>
+    {/* <BrowserRouter>
     <Navbar title ='TextUtils2' mode= {Mode} abouttext = 'About TextUtils' toggleMode={toggleMode}/>
     <Alert alert={alert}/>
       <Routes>
         <Route exact path='/' element={<TextForm heading = 'Enter the text to analyze' mode= {Mode}/>}/> 
         <Route exact path="/about" element={<About />}></Route>	
       </Routes>
-    </BrowserRouter>
-    {/* <div className="container my-3">
+    </BrowserRouter> */}
+    <div className="container my-3">
       <TextForm heading = 'Enter the text to analyze' mode= {Mode}/>
-      </div> */}
+    </div>
     </>
   );
 }
